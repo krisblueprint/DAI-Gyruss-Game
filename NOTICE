@@ -1,0 +1,30 @@
+DAI Gyruss
+Copyright (c) 2026 <NAAM / NAME>
+
+This product is licensed under the MIT License (see LICENSE).
+
+Third-party names and trademarks
+--------------------------------
+- "Gyruss" is a game by Konami. This project is an independent, original
+  clone written from scratch for the DAI Personal Computer. It contains no
+  code, graphics, music or other assets from the original game. It is not
+  affiliated with, endorsed by or sponsored by Konami.
+- "DAI" / "DAI Personal Computer" is a computer designed by Data Applications
+  International (Belgium, 1978). This project is not affiliated with the
+  original manufacturer.
+- "AM9511" is an arithmetic processing unit originally made by AMD. The name
+  is used only to describe the hardware supported by the game.
+
+Not included
+------------
+This repository does NOT contain, and its license does NOT cover:
+- DAI system ROMs (firmware, character ROM, disk firmware, SD-DOS);
+- disk, tape or cassette images of third-party software;
+- any other copyrighted firmware or software.
+To run the game you need a DAI (or an emulator) with its own legally obtained
+ROMs. Disk and tape images are provided as separate release downloads.
+
+Tools
+-----
+The build scripts (assembler and sprite/loader generators) in this project
+are original work and are covered by the MIT License.
