@@ -8,6 +8,8 @@ rekenchip (uitbreiding).
 *An original Gyruss clone for the Belgian DAI Personal Computer, written in
 8080 assembly. Uses the AM9511 APU for floating-point movement.*
 
+[![Titelscherm](startscreen.png)](startscreen.png)
+
 ## Vereisten
 
 - Een DAI met **AM9511** (of een emulator waarbij de AM9511 aan staat). Zonder
