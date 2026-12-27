@@ -1,9 +1,4 @@
-# Schijf- en cassetteafbeeldingen horen bij de Releases, niet in de repository
-release/
-*.hfe
-*.dai
-*.wav
-*.zip
 *.bin
 *.prog
 .vs/
+*.hfe
